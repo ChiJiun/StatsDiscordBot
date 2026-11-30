@@ -108,46 +108,46 @@ To ensure accurate scoring and eliminate arithmetic mistakes, you must perform a
 
 ### State
 
-| Item | Score |
-| ---- | ----- |
-| S1 | |
-| S2 | |
-| S3 | |
-| S4 | |
-| S5 | |
+| Item | Score | Correction and Explanation |
+| ---- | ----- | -------------------------- |
+| S1 | | |
+| S2 | | |
+| S3 | | |
+| S4 | | |
+| S5 | | |
 | **Subtotal** | Sum of above items |
 
 ### Plan
 
-| Item | Score |
-| ---- | ----- |
-| P1 | |
-| P2 | |
-| P3 | |
-| P4 | |
-| P5 | |
+| Item | Score | Correction and Explanation |
+| ---- | ----- | -------------------------- |
+| P1 | | |
+| P2 | | |
+| P3 | | |
+| P4 | | |
+| P5 | | |
 | **Subtotal** | Sum of above items |
 
 ### Do
 
-| Item | Score |
-| ---- | ----- |
-| D1 | |
-| D2 | |
-| D3 | |
-| D4 | |
-| D5 | |
+| Item | Score | Correction and Explanation |
+| ---- | ----- | -------------------------- |
+| D1 | | |
+| D2 | | |
+| D3 | | |
+| D4 | | |
+| D5 | | |
 | **Subtotal** | Sum of above items |
 
 ### Conclude
 
-| Item | Score |
-| ---- | ----- |
-| C1 | |
-| C2 | |
-| C3 | |
-| C4 | |
-| C5 | |
+| Item | Score | Correction and Explanation |
+| ---- | ----- | -------------------------- |
+| C1 | | |
+| C2 | | |
+| C3 | | |
+| C4 | | |
+| C5 | | |
 | **Subtotal** | Sum of above items |
 
 ### Summary
@@ -161,4 +161,6 @@ To ensure accurate scoring and eliminate arithmetic mistakes, you must perform a
 | **Total** | Sum of all section subtotals |
 
 ### Overall
+- **Feedback:** (constructive, 3–5 sentences)
+- **Suggested Improved Answer:** (model solution written clearly)
 - **Total Score:** XX / 20
