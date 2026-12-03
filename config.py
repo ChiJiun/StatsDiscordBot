@@ -7,7 +7,7 @@ load_dotenv()
 # Discord 和 OpenAI 設定
 DISCORD_TOKEN = os.getenv("DISCORD_TOKEN")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-MODEL = "gpt-5-mini"
+MODEL = "gpt-6-luna"
 
 # Google Drive 設定（OAuth2）
 UPLOADS_FOLDER_ID = os.getenv("UPLOADS_FOLDER_ID")
@@ -203,6 +203,14 @@ SPECIFIC_PROMPTS = {
     "SOCS_Comparison_Fulfillment_Test": {
         "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
         "statistics": os.path.join(PROMPTS_DIR, "SOCS_Comparison_Fulfillment_Test.txt")
+    },
+    "6.4-CI for p-Practice A-Round 1": {
+        "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
+        "statistics": os.path.join(PROMPTS_DIR, "6.4-CI for p-Practice A-Round 1.txt")
+    },
+    "6.4-CI for p-Practice A-Round 2": {
+        "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
+        "statistics": os.path.join(PROMPTS_DIR, "6.4-CI for p-Practice A-Round 2.txt")
     }
 }
 
