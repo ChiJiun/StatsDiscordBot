@@ -211,6 +211,22 @@ SPECIFIC_PROMPTS = {
     "6.4-CI for p-Practice A-Round 2": {
         "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
         "statistics": os.path.join(PROMPTS_DIR, "6.4-CI for p-Practice A-Round 2.txt")
+    },
+    "6.4-CI for p-Practice B-Round 1": {
+        "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
+        "statistics": os.path.join(PROMPTS_DIR, "6.4-CI for p-Practice B-Round 1.txt")
+    },
+    "6.4-CI for p-Practice B-Round 2": {
+        "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
+        "statistics": os.path.join(PROMPTS_DIR, "6.4-CI for p-Practice B-Round 2.txt")
+    },
+    "6.3-CI for mu-Practice A-Round 1": {
+        "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
+        "statistics": os.path.join(PROMPTS_DIR, "6.3-CI for mu-Practice A-Round 1.txt")
+    },
+    "6.3-CI for mu-Practice A-Round 2": {
+        "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
+        "statistics": os.path.join(PROMPTS_DIR, "6.3-CI for mu-Practice A-Round 2.txt")
     }
 }
 
