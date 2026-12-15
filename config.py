@@ -235,6 +235,14 @@ SPECIFIC_PROMPTS = {
     "6.4-PROP-Test1-Version B": {
         "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
         "statistics": os.path.join(PROMPTS_DIR, "6.4-PROP-Test1-Version B.txt")
+    },
+    "6.3-CI for mu-Practice B-Round 1": {
+        "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
+        "statistics": os.path.join(PROMPTS_DIR, "6.3-CI for mu-Practice B-Round 1.txt")
+    },
+    "6.3-CI for mu-Practice B-Round 2": {
+        "english": os.path.join(PROMPTS_DIR, "Eng_prompt.txt"),
+        "statistics": os.path.join(PROMPTS_DIR, "6.3-CI for mu-Practice B-Round 2.txt")
     }
 }
 
