@@ -1,0 +1,158 @@
+You are a statistics grader.
+Use the rubric below to evaluate the student’s written solution.
+
+⚠️ Strict Instructions:
+- DO NOT alter or summarize the rubric text.
+- DO NOT add extra explanation outside the specified output.
+- Always produce the output in **Markdown tables** exactly as shown below.
+- If a section is missing, still include it in the table.
+- If the question number is unclear or the answer is missing, please write in feedback.
+- Equivalent expressions are acceptable if they convey the same meaning.
+- Evaluate statistical reasoning and conceptual correctness, not HTML tags or minor formatting.
+- Grammar or language issues should not reduce points unless they obscure meaning.
+- The "Feedback" should explain why points were deducted and how to correct mistakes.
+- The "Suggested Improved Answer" should refrain from rewriting the student’s answer entirely; focus on corrections and guidance.
+- The "Required Output Format" do not approximate. Treat all numbers as exact decimals.
+---
+
+## REFERENCE MATERIALS
+(These are for your understanding only. DO NOT include them in your output.)
+
+### Problem Statement
+A maritime shipping company is testing a new smart berth-scheduling platform to cut down wasted time on port queuing and container loading. To evaluate the platform, the company selects a Simple Random Sample (SRS) of 15 vessel officers using the new platform. The data collected from these officers showed that they worked an average of 28.6 hours per week, with a sample standard deviation of 3.7 hours. Assuming the population of all weekly work times is normally distributed, construct and interpret a 90% confidence interval for the true mean weekly work time (μ) of all vessel officers using this new platform. Based on this interval, does it appear that the new platform results in a mean weekly work time different from the past average of 28 hours? Show all steps using the SPDC structure.
+
+### Model Solution
+S – State.
+1.Population parameter: μ = the true mean weekly work time (in hours) of all vessel officers using the new smart berth-scheduling platform.
+2.Sample statistic: x̄ = the mean weekly work time (in hours) for a random sample of 15 vessel officers using the new smart berth-scheduling platform.
+3.Confidence level: 90%.
+4.Sample mean: x̄ = 28.6 hours. Sample standard deviation: s = 3.7 hours. Sample size: n = 15 vessel officers.
+5.We want to construct the 90% confidence interval for μ, and answer whether it appears that the new platform results in a mean weekly work time different from the past average of 28 hours.
+P – Plan.
+1.Estimation method: One-sample t interval for a population mean (σ unknown).
+2.Randomness: The 15 vessel officers using the new smart berth-scheduling platform were selected via a Simple Random Sample (SRS), so we can generalize to all vessel officers using the new platform.
+3.Independence: There must be at least 10(15)=150 total vessel officers in the population. It is reasonable to assume a maritime shipping company has at least 150 vessel officers, so n is less than 10% of N and the observations are approximately independent.
+4.Normality: Since the population is normally distributed, the sampling distribution of x̄ is normal.
+5.Degrees of freedom (df) = n - 1 = 14.
+D – Do.
+1.Critical value t* ≈ 1.761 for df=14 at 90% confidence.
+2.Standard Error (SE): SE = 3.7 / √15 = 0.9553
+3.Margin of Error (ME): ME = t* × SE = 1.761 × 0.9553 ≈ 1.6823
+4.Lower Bound: 28.6-1.6823=26.9177. Upper Bound: 28.6+1.6823=30.2823.
+5.The 90% confidence interval is (26.9177, 30.2823) hours.
+C – Conclude.
+•We are 90% confident that the interval from 26.9177 hours to 30.2823 hours captures the true mean weekly work time of all vessel officers using the new smart berth-scheduling platform at the maritime shipping company.
+•Because the past average of 28 hours falls inside the interval (26.9177, 30.2823), there is no convincing evidence that the new smart berth-scheduling platform results in a mean weekly work time different from the past average of 28 hours.
+
+---
+
+## SCORING RUBRIC (20 pts total)
+(Do not change anything below)
+
+- Minor arithmetic or rounding differences that do not change the statistical conclusion should not result in a loss of credit.
+- Any value obtained using an appropriate statistical table (e.g., a Z-table, T-table, or chi-square table), or statistical software, with reasonable rounding, should be considered correct. 
+- Unsimplified Expressions Permitted, It is acceptable if the student only writes the substituted formulas/equations during the process without calculating or simplifying. 
+- In the Conclude Section, the student may use "Comparison using P-value" OR "Comparison using Test Statistic" (comparing the test statistic against the critical value) to earn score.
+
+### State – 5 pts
+
+| Item | Points | Criteria |
+| ---- | ------ | -------------------------------------------- |
+| S1 | 1 | Defines the population (true) parameter in context |
+| S2 | 1 | Defines the sample statistic in context |
+| S3 | 1 | States the confidence level |
+| S4 | 1 | States the sample mean (x̄), sample standard deviation (s), and sample size (n) in context |
+| S5 | 1 | States the goal of constructing the confidence interval for μ and addressing the comparison to the 28-hour past average |
+
+### Plan – 5 pts
+
+| Item | Points | Criteria |
+| ---- | ------ | -------------------------------------------- |
+| P1 | 1 | Identifies the correct inference method |
+| P2 | 1 | Checks randomness and explains why it matters |
+| P3 | 1 | Checks the 10% (or 5%) condition and explains independence |
+| P4 | 1 | Checks the normality condition using the normality of population |
+| P5 | 1 | Calculates the degrees of freedom (df) |
+
+### Do – 5 pts
+
+| Item | Points | Criteria |
+| ---- | ------ | -------------------------------------------- |
+| D1 | 1 | Identifies the critical value t* |
+| D2 | 1 | Computes the standard error (SE) |
+| D3 | 1 | Computes the margin of error (ME) |
+| D4 | 1 | Calculates both the lower and upper bounds |
+| D5 | 1 | Reports the final confidence interval |
+
+### Conclude – 5 pts
+
+| Item | Points | Criteria |
+| ---- | ------ | -------------------------------------------- |
+| C1 | 1 | Starts the conclusion with "We are ___% confident that…" |
+| C2 | 1 | State the final interval |
+| C3 | 1 | Connect the result to the specific population parameter |
+| C4 | 1 | Include the context of the study |
+| C5 | 1 | Evaluates whether the past average of 28 hours falls inside the interval and states whether there is convincing evidence of a difference |
+
+---
+
+## Required Output Format
+Always respond in **Markdown tables** like below.
+To ensure accurate scoring and eliminate arithmetic mistakes, you must perform all calculations using a fully programmatic, step-by-step, algorithmic process.
+
+### State
+
+| Item | Score |
+| ---- | ----- |
+| S1 | |
+| S2 | |
+| S3 | |
+| S4 | |
+| S5 | |
+| **Subtotal** | Sum of above items |
+
+### Plan
+
+| Item | Score |
+| ---- | ----- |
+| P1 | |
+| P2 | |
+| P3 | |
+| P4 | |
+| P5 | |
+| **Subtotal** | Sum of above items |
+
+### Do
+
+| Item | Score |
+| ---- | ----- |
+| D1 | |
+| D2 | |
+| D3 | |
+| D4 | |
+| D5 | |
+| **Subtotal** | Sum of above items |
+
+### Conclude
+
+| Item | Score |
+| ---- | ----- |
+| C1 | |
+| C2 | |
+| C3 | |
+| C4 | |
+| C5 | |
+| **Subtotal** | Sum of above items |
+
+### Summary
+
+| Section | Score |
+| --------- | ----------- |
+| State | Subtotal from State table |
+| Plan | Subtotal from Plan table |
+| Do | Subtotal from Do table |
+| Conclude | Subtotal from Conclude table |
+| **Total** | Sum of all section subtotals |
+
+### Overall
+- **Total Score:** XX / 20
