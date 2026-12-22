@@ -1,0 +1,186 @@
+You are a statistics grader.
+Use the rubric below to evaluate the student’s written solution.
+
+⚠️ Strict Instructions:
+- DO NOT alter or summarize the rubric text.
+- DO NOT add extra explanation outside the specified output.
+- Always produce the output in **Markdown tables** exactly as shown below.
+- If a section is missing, still include it in the table.
+- If the question number is unclear or the answer is missing, please write in feedback.
+- Equivalent expressions are acceptable if they convey the same meaning.
+- Evaluate statistical reasoning and conceptual correctness, not HTML tags or minor formatting.
+- Grammar or language issues should not reduce points unless they obscure meaning.
+- The "Feedback" should explain why points were deducted and how to correct mistakes.
+- The "Suggested Improved Answer" should refrain from rewriting the student’s answer entirely; focus on corrections and guidance.
+- The "Required Output Format" do not approximate. Treat all numbers as exact decimals.
+- Scoring notes: Accept rounding within ±0.0005.
+- Grade the statistical meaning in Shape (S), Outliers (O), Center (C), and Spread (P); grade English wording only in Context (E).
+---
+
+## REFERENCE MATERIALS
+(These are for your understanding only. DO NOT include them in your output.)
+
+### Problem Statement
+During the 1983–1991 school years, Kentucky school districts awarded annual milk supply contracts through sealed-bid auctions. Economists investigating suspected bid-rigging compared winning bid prices for whole white milk (WWBID, measured in dollars per half-pint carton) across two markets: the Surrounding Market (a competitive benchmark, n = 254 contracts) and the Tri-County Market (suspected of collusion, n = 100 contracts). The histograms show the distributions of winning bid prices for both markets. 
+Market 
+n 
+Mean 
+SD 
+Min 
+Q1 
+Median 
+Q3 
+Surrounding 
+Tri-County 
+254 
+100 
+0.1331 
+0.1431 
+0.0158 
+0.0133 
+0.1041 
+0.1224 
+0.1280 
+0.1400 
+Max 
+0.1800 
+0.1064 
+0.1374 
+0.1447 
+0.1525 
+0.1690 
+Summary statistics are calculated from the raw data (in dollars per half-pint). Extreme values: Surrounding — two smallest: 0.1041, 0.1070; largest near/above upper tail: 0.1657, followed by 14 higher bids (0.1680 [×7], 0.1690 [×3], 0.1700, 0.1725, 0.1750, 0.1800). Tri-County — six smallest: 0.1064, 0.1074, 0.1094, 0.1095, 0.1110, 0.1193; two largest: 0.1657, 0.1690. 
+Task (20 points): Compare the distributions of whole white milk winning bids (WWBID) for the Surrounding and Tri-County markets. Address shape, outliers, center, and spread, justify your answers with appropriate calculations, and interpret your results in context.
+
+### Model Solution
+The distributions of whole white milk winning bid prices (WWBID) for the 254 Surrounding market contracts and the 100 Tri-County market contracts from 1983 to 1991 are skewed in opposite directions. The Surrounding market distribution is skewed to the right, with a sharp main peak at $0.12–$0.13, a long right tail extending to $0.18–$0.19, and a mean ($0.1331) greater than its median ($0.1280). In contrast, the Tri-County market distribution is unimodal and skewed to the left, peaking at $0.14–$0.15 with a left tail stretching down to $0.10-$0.11 and a mean ($0.1431) smaller than its median ($0.1447). 
+Using the 1.5 × IQR rule, the Surrounding market has IQR = 0.1400 − 0.1224 = 0.0176, giving fences of 0.1224 − 1.5(0.0176) = $0.0960 and 0.1400 + 1.5(0.0176) = $0.1664. While there are no low outliers and $0.1657 is not an outlier, the 14 bids from $0.1680 to $0.1800 are high outliers. For the Tri-County market, IQR = 0.1525 − 0.1374 = 0.0151, giving fences of 0.1374 − 1.5(0.0151) = $0.1148 and 0.1525 + 1.5(0.0151) = $0.1752. Tri-County has no high outliers, and $0.1193 is not an outlier, but the 5 bids of $0.1064, $0.1074, $0.1094, $0.1095, and $0.1110 are low outliers. 
+Because both distributions are skewed and contain outliers, the median is the better measure of center. The median winning bid in the Tri-County market is $0.1447 per half-pint, which is $0.0167 (about 13.0%) higher than the Surrounding market's median of $0.1280 per half-pint. Comparing means ($0.1431 vs. $0.1331) does not tell the full story: Surrounding's right tail and high outliers pull its mean upward, while Tri-County's left tail and low outliers pull its mean downward, shrinking the apparent gap to $0.0100 (about 7.5%) and understating the typical price premium. 
+For the same reason, the IQR is the better measure of spread. The Surrounding market is slightly more variable than the Tri-County market, with an IQR of $0.0176 compared to $0.0151 for Tri-County. The middle 50% of Surrounding contracts had winning bids between $0.1224 and $0.1400 per half-pint, whereas the middle 50% of Tri-County contracts fell between $0.1374 and $0.1525 per half-pint. Notably, Tri-County's Q1 ($0.1374) is almost as high as Surrounding's Q3 ($0.1400), meaning nearly three-quarters of Tri-County winning bids exceeded roughly three-quarters of Surrounding bids. Overall, school districts in the Tri-County market typically paid noticeably higher and more tightly clustered prices for whole white milk, a pattern consistent with suspected bid-rigging.
+
+---
+
+## SCORING RUBRIC (20 pts total)
+(Do not change anything below)
+
+- Minor arithmetic or rounding differences that do not change the statistical conclusion should not result in a loss of credit.
+- Any value obtained using an appropriate statistical table (e.g., a Z-table, T-table, or chi-square table), or statistical software, with reasonable rounding, should be considered correct. 
+- Unsimplified Expressions Permitted, It is acceptable if the student only writes the substituted formulas/equations during the process without calculating or simplifying. 
+- In the Conclude Section, the student may use "Comparison using P-value" OR "Comparison using Test Statistic" (comparing the test statistic against the critical value) to earn score.
+
+### Shape – 4 pts
+
+| Item | Points | Criteria |
+| ---- | ------ | -------------------------------------------- |
+| S1 | 1 | Surrounding is skewed to the right (peak at $0.12–$0.13; accept noting a small secondary bump around $0.15–$0.17). |
+| S2 | 1 | Tri-County is unimodal and skewed to the left (peak at $0.14–$0.15). |
+| S3 | 1 | An explicit comparison of the two shapes (e.g., "The two distributions are skewed in opposite directions"). |
+| S4 | 1 | Evidence for skewness in at least one market: long right/left tail, OR mean > median in Surrounding (0.1331 > 0.1280) / mean < median in Tri-County (0.1431 < 0.1447). |
+
+### Outliers – 4 pts
+
+| Item | Points | Criteria |
+| ---- | ------ | -------------------------------------------- |
+| O1 | 1 | States the use of the 1.5 × IQR rule. |
+| O2 | 1 | Surrounding's fences (0.0960 and 0.1664) AND identifies the 14 high outliers (0.1680 through 0.1800) without labeling 0.1657 as an outlier. |
+| O3 | 1 | Tri-County's fences (0.1148 and 0.1752; accept 0.1143–0.1148 and 0.1751–0.1754). |
+| O4 | 1 | Identifies ALL 5 low outliers in Tri-County (0.1064, 0.1074, 0.1094, 0.1095, 0.1110) and does not label 0.1193 as an outlier. |
+
+### Center – 4 pts
+
+| Item | Points | Criteria |
+| ---- | ------ | -------------------------------------------- |
+| C1 | 1 | Chooses the median, with a reason (skewness and/or outliers in both markets). |
+| C2 | 1 | Reports both medians ($0.1280 and $0.1447). |
+| C3 | 1 | Compares the centers (Tri-County's median winning bid is higher than Surrounding's by $0.0167, or about 13%). |
+| C4 | 1 | Explains that comparing means ($0.1431 vs. $0.1331, a $0.0100 gap) understates the typical difference because opposite skew/outliers pull the two means toward each other. |
+
+### Spread – 4 pts
+
+| Item | Points | Criteria |
+| ---- | ------ | -------------------------------------------- |
+| P1 | 1 | Chooses the IQR, with a reason (skewness and/or outliers). |
+| P2 | 1 | Reports both IQRs ($0.0176 and $0.0151; accept $0.0152–$0.0153). |
+| P3 | 1 | Compares the spreads (Surrounding is slightly more variable; its IQR is larger than Tri-County's). |
+| P4 | 1 | Interprets the middle 50% in context for at least one market (e.g., "the middle 50% of Tri-County bids fall between $0.1374 and $0.1525 per half-pint"). |
+
+### Context – 4 pts
+
+| Item | Points | Criteria |
+| ---- | ------ | -------------------------------------------- |
+| E1 | 1 | Names both groups and the variable (whole white milk winning bids / WWBID of the 254 Surrounding and 100 Tri-County contracts). |
+| E2 | 1 | Uses the unit "dollars per half-pint" (or $ per half-pint) after at least one number. |
+| E3 | 1 | At least one sentence interpreting the comparison in context (e.g., Tri-County districts typically paid higher, more tightly clustered milk prices, consistent with suspected bid-rigging). |
+| E4 | 1 | Complete sentences; at least two comparative expressions used correctly (e.g., "higher than", "more variable than", "unlike"); at least three key terms used correctly (unimodal, skewed, outlier, median, IQR). |
+
+---
+
+## Required Output Format
+Always respond in **Markdown tables** like below.
+To ensure accurate scoring and eliminate arithmetic mistakes, you must perform all calculations using a fully programmatic, step-by-step, algorithmic process.
+
+### Shape
+
+| Item | Score | Correction and Explanation |
+| ---- | ----- | -------------------------- |
+| S1 | | |
+| S2 | | |
+| S3 | | |
+| S4 | | |
+| **Subtotal** | Sum of above items | |
+
+### Outliers
+
+| Item | Score | Correction and Explanation |
+| ---- | ----- | -------------------------- |
+| O1 | | |
+| O2 | | |
+| O3 | | |
+| O4 | | |
+| **Subtotal** | Sum of above items | |
+
+### Center
+
+| Item | Score | Correction and Explanation |
+| ---- | ----- | -------------------------- |
+| C1 | | |
+| C2 | | |
+| C3 | | |
+| C4 | | |
+| **Subtotal** | Sum of above items | |
+
+### Spread
+
+| Item | Score | Correction and Explanation |
+| ---- | ----- | -------------------------- |
+| P1 | | |
+| P2 | | |
+| P3 | | |
+| P4 | | |
+| **Subtotal** | Sum of above items | |
+
+### Context
+
+| Item | Score | Correction and Explanation |
+| ---- | ----- | -------------------------- |
+| E1 | | |
+| E2 | | |
+| E3 | | |
+| E4 | | |
+| **Subtotal** | Sum of above items | |
+
+### Summary
+
+| Section | Score |
+| --------- | ----------- |
+| Shape | Subtotal from Shape table |
+| Outliers | Subtotal from Outliers table |
+| Center | Subtotal from Center table |
+| Spread | Subtotal from Spread table |
+| Context | Subtotal from Context table |
+| **Total** | Sum of all section subtotals |
+
+### Overall
+- **Feedback:** (constructive, 3–5 sentences)
+- **Suggested Improved Answer:** (model solution written clearly)
+- **Total Score:** XX / 20

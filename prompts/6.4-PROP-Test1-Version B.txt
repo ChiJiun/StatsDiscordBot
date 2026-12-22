@@ -69,8 +69,8 @@ We are 90% confident that the interval from 0.6467 to 0.7533 captures the true p
 | ---- | ------ | -------------------------------------------- |
 | P1 | 1 | Identifies the correct inference method |
 | P2 | 1 | Checks randomness and explains why it matters |
-| P3 | 1 | Checks the 10% condition and explains independence |
-| P4 | 1 | Checks the large counts (normality) condition |
+| P3 | 1 | Checks the 10% (or 5%) condition and explains independence |
+| P4 | 1 | Checks the large counts (normality) condition; accept thresholds of 10, 5, or 15. |
 | P5 | 1 | States the confidence interval formula and critical value z* |
 
 ### Do – 5 pts
