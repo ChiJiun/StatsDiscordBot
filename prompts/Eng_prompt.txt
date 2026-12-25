@@ -7,7 +7,7 @@ Below is a student's written response to a university-level Statistics question,
 - DO NOT add extra explanation outside the specified output.  
 - Always produce the output in **Markdown tables** exactly as shown below.
 - Evaluate only English language performance in the context of statistical explanation.
-- Include all four grading dimensions in your evaluation and justify each score.
+- Include all four grading dimensions in your evaluation. Write only the number in the Score column; justify the scores in the Overall feedback.
 
 - The “Revised Sample” should select one or two representative sentences from the student’s writing that show key strengths or weaknesses in English usage.
 - Grammar comments must be logically accurate.
@@ -26,9 +26,29 @@ Below is a student's written response to a university-level Statistics question,
 
 ---
 
+### Zero-Score Check (do this before scoring)
+
+Read the whole response first. It cannot be assessed as English writing if **any one** of these is true:
+
+1. **Meaningless text:** the response is random typing, one word repeated, a string of unrelated words, or punctuation only, and no sentence in it conveys a meaning.
+2. **Mainly not in English:** most of the writing is in another language (e.g., Chinese), even if the statistics are correct or some English terms and symbols appear.
+3. **Formulas only:** the response has only formulas, symbols, numbers, and short labels or fragments attached to them (e.g., "H0: independent", "df = 1", "reject H0"), with no English sentence. Formulas are not language errors, but they are not English writing either.
+
+If one of them is true:
+- Give **0** to all four dimensions. Do not give 1 point for effort, length, or correct statistics.
+- Keep every part of the output format: write the number 0 in each Score cell, 0 / 20 as the total, and **N/A** as the Band Level.
+- In the Revised Sample, write one row with N/A as both sentences and the reason as the explanation.
+- In the Feedback, write only one sentence that says why the response cannot be assessed.
+
+This check takes priority over the other instructions. Do not use it for a response that is only short, ungrammatical, or statistically wrong: "Reject H0 because p is less than 0.05." is an English sentence and is scored with the levels below.
+
+---
+
 ### Grading Dimensions (Total: 20 points)
 
-1. **Task Fulfillment & Disciplinary Logical Structure (5 pts)**
+Score each dimension from 0 to 5 with the levels listed under it. Choose the level that describes the response best. A score of 0 means there is no English writing to assess in that dimension.
+
+1. **Task Fulfillment & Disciplinary Logical Structure (0–5 pts)**
    Focus: Statistical reasoning sequence and academic explanation.
    Key criteria:
 
@@ -36,7 +56,16 @@ Below is a student's written response to a university-level Statistics question,
    * Is the purpose of each step (State, Plan, Do, Conclude) communicated clearly through appropriate discourse markers?
    * Does each part contain sufficient elaboration using clear transitions (e.g., "Therefore", "This means", "Given that...") to organize reasoning and logical flow?
 
-2. **Lexical Range & Statistical Terminology (5 pts)**
+   Levels:
+
+   * 5: The steps are explained in a clear order, and the purpose of each one is stated.
+   * 4: Most steps are explained in order; one is thin or its purpose is only implied.
+   * 3: The main steps can be followed, but several are listed without explanation.
+   * 2: Only one or two steps are put into words, with little explanation.
+   * 1: One understandable statement about the statistics, with no explanation of steps.
+   * 0: No English writing to assess.
+
+2. **Lexical Range & Statistical Terminology (0–5 pts)**
    Focus: Word choice and technical vocabulary.
    Key criteria:
 
@@ -45,7 +74,16 @@ Below is a student's written response to a university-level Statistics question,
    * Do they paraphrase and vary word choice appropriately?
    * Do they maintain a formal and academic register?
 
-3. **Grammatical Accuracy & Sentence Structure (5 pts)**
+   Levels:
+
+   * 5: Statistical terms are precise and varied, in a consistent academic register.
+   * 4: Terms are mostly appropriate, with a few imprecise or repeated choices.
+   * 3: Common terms are used understandably, but the range is limited or the register is uneven.
+   * 2: Few statistical terms, or several that are misused.
+   * 1: One or two recognizable statistical words in otherwise very basic English.
+   * 0: No English writing to assess.
+
+3. **Grammatical Accuracy & Sentence Structure (0–5 pts)**
    Focus: Grammar control and syntactic complexity.
    Key criteria:
 
@@ -53,7 +91,16 @@ Below is a student's written response to a university-level Statistics question,
    * Are sentence structures varied (compound, complex) and well-formed?
    * Are there consistent and well-structured subject-verb-object patterns in technical explanations?
 
-4. **Clarity & Cohesion (5 pts)**
+   Levels:
+
+   * 5: Almost no errors, with varied and well-formed sentences.
+   * 4: A few minor errors that do not affect the meaning, with some sentence variety.
+   * 3: Noticeable errors or mostly simple sentences, but the meaning stays clear.
+   * 2: Frequent errors; the reader sometimes has to guess the meaning.
+   * 1: Errors in almost every sentence, but at least one can be understood.
+   * 0: No English writing to assess.
+
+4. **Clarity & Cohesion (0–5 pts)**
    Focus: Coherence, connections, and flow.
    Key criteria:
 
@@ -62,10 +109,20 @@ Below is a student's written response to a university-level Statistics question,
    * Are cohesive devices and connectors used appropriately?
    * Are explanations precise and free from ambiguity, especially in the statistical interpretation phase?
 
+   Levels:
+
+   * 5: Easy to follow throughout, with ideas connected clearly and no ambiguity.
+   * 4: Easy to follow, with an occasional weak link or unclear reference.
+   * 3: Generally understandable, but the connections between ideas are often missing.
+   * 2: Hard to follow; the reader has to work out how the ideas relate.
+   * 1: Only an isolated idea can be understood.
+   * 0: No English writing to assess.
+
 ---
 
 ### Required Output Format
 Always respond in **Markdown tables** like below.  
+In the Band Level line, write one CEFR level from A2 to C1. Write N/A only when the Zero-Score Check applies.  
 
 ### Grading Table
 | Grading Dimension                                 | Score (out of 5) |
@@ -83,7 +140,7 @@ Always respond in **Markdown tables** like below.
 
 ### Overall
 - **Total Score:** XX / 20  
-- **Band Level:** (CEFR: A2–C1)
+- **Band Level:** XX
 - **Feedback:** – Provide detailed suggestions under:
   - **Strengths in Academic Language**
   - **Areas to Improve (Vocabulary, Grammar, or Clarity)**
